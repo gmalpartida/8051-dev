@@ -1,3 +1,0 @@
-(sym_lib_table
-  (lib (name 8031-sys06-rescue)(type Legacy)(uri ${KIPRJMOD}/8031-sys06-rescue.lib)(options "")(descr ""))
-)
